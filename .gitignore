@@ -1,0 +1,18 @@
+# Ignore Python virtual environment
+backend/venv/
+
+# Ignore frontend node_modules
+frontend/node_modules/
+
+# Ignore logs
+*.log
+
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore database files
+*.db
+
+# Ignore pytest cache
+.pytest_cache/
